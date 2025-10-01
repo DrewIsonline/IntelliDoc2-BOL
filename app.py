@@ -6,6 +6,9 @@ from pathlib import Path
 from datetime import datetime
 
 import streamlit as st
+
+st.set_page_config(page_title="IntelliDoc 2.0- BOL Guardian", layout="centered")
+
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 # ---- Project paths
@@ -116,7 +119,6 @@ ENV = Environment(loader=FileSystemLoader([str(EXPORTERS)]),
 # ===========================================================
 #                 STREAMLIT APP
 # ===========================================================
-st.set_page_config(page_title="IntelliDoc 2.0- BOL Guardian", layout="centered")
 st.title("IntelliDoc 2.0- BOL Guardian")
 st.caption("Think • Document • Teach — eDoc + local PDF with proof hash")
 
@@ -278,3 +280,4 @@ if submitted:
         st.warning(f"Could not save PDF copy: {e}")
 
     st.caption(f"Proof: hash={bol_hash[:10]} • bundle={bundle_hash[:10]} • ts={now_pt_iso()} • build {bol.get('version','1.0.0')}")
+
