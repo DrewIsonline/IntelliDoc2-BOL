@@ -1,0 +1,46 @@
+{
+  "default": {
+    "branding": {
+      "name": "IntelliDoc 2.0 — BOL Guardian",
+      "logo": "logo.svg",
+      "primary": "#FF9900",
+      "dark": "#111111"
+    },
+    "labels": {
+      "shipper": "Shipper",
+      "consignee": "Consignee",
+      "bill_to": "Bill-To",
+      "carrier": "Carrier",
+      "pickup": "Pickup",
+      "delivery_req": "Delivery (req.)",
+      "accessorials": "Accessorials",
+      "incoterms": "Incoterms",
+      "freight": "Freight",
+      "signatures": "Signatures",
+      "instructions": "Instructions",
+      "references": "References"
+    },
+    "aliases": { "customer": "consignee" },
+    "defaults": { "units": "imperial", "time_window_pickup": null },
+    "features": { "require_msds_for_hazmat": true, "signature_typed_ok": true },
+    "export": { "pdf_terms_block": null, "out_dir": "out" },
+    "assets_dir": "assets"
+  },
+  "companies": {
+    "acme_logistics": {
+      "branding": { "name": "ACME Logistics", "logo": "acme_logo.svg" },
+      "labels":   { "consignee": "Delivery Customer" },
+      "export":   { "pdf_terms_block": "All freight subject to ACME terms and carrier tariffs.", "out_dir": "out/acme" }
+    },
+    "Drew Is..Innovations": {
+      "branding": { "name": "Drew Is..Innovations", "logo": "DrewIs_logo.svg" },
+      "labels":   { "bill_to": "3rd-Party Billing" },
+      "export":   { "out_dir": "out/Drew Is.." }
+    },
+    "northstar_supply": {
+      "branding": { "name": "NorthStar Supply", "logo": "northstar.svg" },
+      "labels":   { "consignee": "Customer" },
+      "export":   { "pdf_terms_block": "Subject to NorthStar terms and carrier tariffs.", "out_dir": "out/northstar" }
+    }
+  }
+}

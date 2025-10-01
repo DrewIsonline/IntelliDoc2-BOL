@@ -1,0 +1,21 @@
+{
+  "required": ["shipper","consignee","carrier","freight_items","pickup","delivery"],
+  "properties": {
+    "shipper": {"type":"object","required":["name","address"]},
+    "consignee": {"type":"object","required":["name","address"]},
+    "carrier": {"type":"object","required":["name"]},
+    "pickup": {"type":"object","required":["date"]},
+    "delivery": {"type":"object","required":["date_req"]},
+    "freight_items": {
+      "type":"array",
+      "minItems": 1,
+      "items": {
+        "type":"object",
+        "required":["packages","pkg_type","description","weight_lbs"],
+        "properties": {
+          "hazmat": {"type":"boolean"}
+        }
+      }
+    }
+  }
+}
